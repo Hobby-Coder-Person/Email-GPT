@@ -4,4 +4,3 @@
 
 [DEPRICATED]You can test it with the following email address, I have it running on my laptop so, if it dosent work, Im sorry,
 Also try not to spam.
-**************@gmail.com
